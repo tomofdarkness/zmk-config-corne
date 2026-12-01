@@ -68,11 +68,6 @@
     combos {
         compatible = "zmk,combos";
 
-        escape {
-            bindings = <&kp ESCAPE>;
-            key-positions = <13 29>;
-        };
-
         perc {
             bindings = <&kp PERCENT>;
             key-positions = <5 17>;
